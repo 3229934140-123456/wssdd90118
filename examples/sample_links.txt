@@ -1,0 +1,23 @@
+# 舆情监测每日链接清单示例
+# 格式：URL<TAB>原始标题（可选）
+# 以 # 开头的行为注释，空行会被忽略
+
+https://finance.sina.com.cn/roll/2024-06-15/doc-include-example.shtml	央行宣布下调存款准备金率0.5个百分点
+https://www.eastmoney.com/a/20240615-example001.html	降准落地释放长期资金约1万亿元
+https://finance.qq.com/a/20240615001234.htm	央行降准利好哪些板块？机构解读来了
+https://www.163.com/money/article/example降准.html	降准信号释放 A股市场反应积极
+https://mp.weixin.qq.com/s?__biz=example123	深度解读：本次降准的背景和影响
+https://www.thepaper.cn/newsDetail_forward_example	降准后楼市怎么走？专家最新分析
+https://www.cls.cn/detail/1234567	【快讯】央行决定于6月20日下调存款准备金率
+https://www.yicai.com/news/example.html	降准降息预期升温 债市走强
+https://36kr.com/p/example-article-id	降准对科技股意味着什么？
+https://m.weibo.cn/status/example-123456	#央行降准#话题冲上热搜第一
+https://baijiahao.baidu.com/s?id=example-token	一文看懂：降准和普通人有什么关系
+https://finance.huanqiu.com/article/example-token	外资机构看好降准后中国经济前景
+https://www.nbd.com.cn/articles/2024-06-15/example.html	降准落地 银行板块集体走高
+https://www.21jingji.com/2024/6-15/example-news.html	LPR报价大概率下调 房贷成本或降低
+https://www.chinadaily.com.cn/a/202406/15/example.html	China cuts RRR to boost economic recovery
+https://www.bjd.com.cn/a/202406/15/example-local.html	北京地区银行跟进降准政策 加大信贷投放
+https://www.shobserver.com/news/detail?id=example	上海金融机构解读降准：支持实体经济力度加大
+https://example.invalid.domain.xyz/broken-link.html	这是一个无效域名用于测试访问失败
+https://www.invalid-site-12345.com/news/example.html	另一个测试链接不可达的情况
